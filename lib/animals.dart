@@ -3,6 +3,7 @@
 
 class Animal {
   final String name;
+
   Animal(this.name);
 
   String makeSound() => '...';
@@ -10,12 +11,21 @@ class Animal {
 
 class Dog extends Animal {
   Dog(super.name);
+
+  @override
+  String makeSound() => 'Woof';
 }
 
 class Cat extends Animal {
   Cat(super.name);
+
+  @override
+  String makeSound() => 'Meow';
 }
 
 class Cow extends Animal {
   Cow(super.name);
+
+  @override
+  String makeSound() => 'Moo';
 }

@@ -3,7 +3,16 @@
 
 class Student {
   final String name;
-  double grade = 0;
+  double _grade = 0;
 
   Student(this.name);
+
+  double get grade => _grade;
+
+  set grade(double value) {
+    _grade = value;
+  }
+
+  @override
+  String toString() => '$name (Grade: $_grade)';
 }
